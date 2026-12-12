@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fff7ee">
+  <meta name="description" content="互動式 AI Agent 任務設計教學網站：學習提示詞八大要素、瀏覽 24 個情境實例、一鍵複製提示詞並親手設計自己的代理人任務。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Agent 教室">
+  <title>AI Agent 任務設計教室 | Agent Studio</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./assets/icons.js"></script>
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#home" data-nav="home">
+        <img src="./assets/mark.svg" width="42" height="42" alt="">
+        <span id="brandName">Agent 教室</span>
+      </a>
+      <nav class="tabs" id="tabs" aria-label="主選單"></nav>
+      <div class="tools" id="tools"></div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="view" id="view-home" data-view="home"></section>
+    <section class="view" id="view-learn" data-view="learn" hidden></section>
+    <section class="view" id="view-examples" data-view="examples" hidden></section>
+    <section class="view" id="view-designer" data-view="designer" hidden></section>
+    <section class="view" id="view-quiz" data-view="quiz" hidden></section>
+  </main>
+
+  <footer class="foot wrap" id="foot"></footer>
+
+  <nav class="bottom" id="bottomNav" aria-label="快速切換"></nav>
+
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <noscript><p class="noscript">請啟用 JavaScript 來使用 AI Agent 任務設計教室。</p></noscript>
+</body>
+</html>
